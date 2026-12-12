@@ -44,4 +44,4 @@ Sample Browser is an ongoing personal experiment in music software and interface
 
 Feedback and bug reports are welcome through the Issues section of this repository.
 
-Designed and developed by Etiyene Eshett.
+
